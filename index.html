@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Higher or Lower - Market Cap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="score">
+            <h2>Score: <span id="score">0</span></h2>
+        </div>
+        
+        <div class="game-area">
+            <!-- Left Company -->
+            <div class="company-card left-card" id="leftCard">
+                <div class="company-info">
+                    <h2 class="company-name" id="leftCompanyName">Apple Inc.</h2>
+                    <p class="company-description" id="leftCompanyDescription">Technology company that designs and manufactures consumer electronics, software, and online services</p>
+                    <p class="company-industry" id="leftCompanyIndustry">Technology</p>
+                    <div class="market-cap" id="leftMarketCap">
+                        <span class="market-cap-label">Market Cap:</span>
+                        <span class="market-cap-value">$3.0T</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VS Divider -->
+            <div class="vs-divider">
+                <div class="vs-text">VS</div>
+            </div>
+
+            <!-- Right Company -->
+            <div class="company-card right-card" id="rightCard">
+                <div class="company-info">
+                    <h2 class="company-name" id="rightCompanyName">NVIDIA Corporation</h2>
+                    <p class="company-description" id="rightCompanyDescription">Designs and manufactures graphics processing units and system on a chip units for gaming, professional, and datacenter markets</p>
+                    <p class="company-industry" id="rightCompanyIndustry">Technology</p>
+                    <div class="market-cap hidden" id="rightMarketCap">
+                        <span class="market-cap-label">Market Cap:</span>
+                        <span class="market-cap-value">Loading...</span>
+                    </div>
+                    <div class="loading hidden" id="rightLoading">
+                        <div class="loading-spinner"></div>
+                        <span>Loading market cap...</span>
+                    </div>
+                </div>
+                
+                <div class="guess-buttons" id="guessButtons">
+                    <button class="guess-btn higher-btn" id="higherBtn">
+                        <span class="btn-icon">↑</span>
+                        HIGHER
+                    </button>
+                    <button class="guess-btn lower-btn" id="lowerBtn">
+                        <span class="btn-icon">↓</span>
+                        LOWER
+                    </button>
+                </div>
+
+                <div class="result hidden" id="result">
+                    <div class="result-icon" id="resultIcon">✓</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-over hidden" id="gameOver">
+            <h2>Game Over!</h2>
+            <p>Final Score: <span id="finalScore">0</span></p>
+            <button class="play-again-btn" id="playAgainBtn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="companies.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
